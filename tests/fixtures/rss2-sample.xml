@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>Sample News Feed</title>
+    <link>https://example.com</link>
+    <description>A sample RSS 2.0 feed for testing</description>
+    <language>en-us</language>
+    <lastBuildDate>Wed, 18 Mar 2026 10:00:00 GMT</lastBuildDate>
+
+    <item>
+      <title>First Article: Big News Today</title>
+      <link>https://example.com/articles/big-news</link>
+      <guid isPermaLink="true">https://example.com/articles/big-news</guid>
+      <pubDate>Wed, 18 Mar 2026 09:00:00 GMT</pubDate>
+      <dc:creator>Jane Smith</dc:creator>
+      <description><![CDATA[<p>This is the description of the first article. It contains some <strong>HTML formatting</strong> and important information.</p>]]></description>
+    </item>
+
+    <item>
+      <title>Second Article: Market Update</title>
+      <link>https://example.com/articles/market-update</link>
+      <guid isPermaLink="true">https://example.com/articles/market-update</guid>
+      <pubDate>Tue, 17 Mar 2026 14:30:00 GMT</pubDate>
+      <dc:creator>Bob Johnson</dc:creator>
+      <description><![CDATA[Markets showed strong performance this week. <script>alert('xss')</script> Analysts expect continued growth.]]></description>
+    </item>
+
+    <item>
+      <title>Third Article: No PubDate</title>
+      <link>https://example.com/articles/no-pubdate</link>
+      <guid isPermaLink="true">https://example.com/articles/no-pubdate</guid>
+      <description>This article has no pubDate — the normalizer should handle this gracefully.</description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,39 @@
+{
+  "items": [
+    {
+      "id": "nasa-artemis-2024-report",
+      "title": "NASA Artemis Program: Progress Report 2024",
+      "url": "https://www.nasa.gov/wp-content/uploads/2024/03/artemis-progress-report-2024.pdf",
+      "author": "NASA",
+      "pubDate": "2024-03-01T00:00:00Z",
+      "description": "A comprehensive progress report on the Artemis program's mission to return humans to the Moon, covering technical milestones, partnerships, and the path forward for sustainable lunar exploration.",
+      "categories": ["space", "science", "government"],
+      "thumbnail": "https://www.nasa.gov/wp-content/themes/nasa/assets/images/nasa-logo.svg",
+      "status": "active",
+      "addedAt": "2026-03-18T10:00:00Z"
+    },
+    {
+      "id": "mit-open-data-2025",
+      "title": "Open Data in Scientific Research — MIT Report 2025",
+      "url": "https://libraries.mit.edu/opendata/reports/mit-open-data-2025.pdf",
+      "author": "MIT Libraries",
+      "pubDate": "2025-06-01T00:00:00Z",
+      "description": "An examination of open data practices across MIT research departments, with policy recommendations for data stewardship and reproducibility in modern scientific research.",
+      "categories": ["research", "open-data", "academic"],
+      "thumbnail": "https://libraries.mit.edu/wp-content/uploads/2023/01/mit-libraries-logo.png",
+      "status": "active",
+      "addedAt": "2026-03-18T10:00:00Z"
+    },
+    {
+      "id": "who-global-health-report-2024",
+      "title": "World Health Organization Global Health Report 2024",
+      "url": "https://www.who.int/publications/i/item/global-health-report-2024",
+      "author": "World Health Organization",
+      "pubDate": "2024-09-15T00:00:00Z",
+      "description": "The WHO annual global health report covering disease burden, health system performance, and progress toward universal health coverage across 194 member states.",
+      "categories": ["health", "global", "government", "research"],
+      "status": "active",
+      "addedAt": "2026-03-18T10:00:00Z"
+    }
+  ]
+}

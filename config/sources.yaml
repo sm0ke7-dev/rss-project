@@ -1,0 +1,72 @@
+# config/sources.yaml
+# Define all content sources here. The aggregator reads this on every run.
+# Add a new source by adding a new entry — no code changes required.
+#
+# Source types:
+#   youtube-rss  — YouTube channel/playlist Atom feed (free, no API key, max 15 videos)
+#   rss          — Standard RSS 2.0 or Atom feed
+#   static       — Manually curated items from static-items.json
+#   soundcloud-api — SoundCloud (Phase 2, leave active: false)
+
+sources:
+
+  # ── YouTube Channels (free Atom RSS, no API key required) ───────────────────
+
+  - id: ted-talks-youtube
+    type: youtube-rss
+    label: "TED Talks"
+    category: authority
+    channelId: "UCAuUUnT6oDeKwE6v1NGQxug"
+    # URL auto-constructed: https://www.youtube.com/feeds/videos.xml?channel_id=UCAuUUnT6oDeKwE6v1NGQxug
+    active: true
+    ttlMinutes: 60
+    maxItems: 8
+
+  - id: veritasium-youtube
+    type: youtube-rss
+    label: "Veritasium"
+    category: authority
+    channelId: "UCHnyfMqiRRG1u-2MsSQLbXA"
+    active: true
+    ttlMinutes: 60
+    maxItems: 5
+
+  # ── RSS / Atom Feeds ────────────────────────────────────────────────────────
+
+  - id: bbc-news-rss
+    type: rss
+    label: "BBC News"
+    category: freshness
+    url: "https://feeds.bbci.co.uk/news/rss.xml"
+    active: true
+    ttlMinutes: 30
+    maxItems: 10
+
+  - id: hacker-news-rss
+    type: rss
+    label: "Hacker News Top Stories"
+    category: freshness
+    url: "https://hnrss.org/frontpage"
+    active: true
+    ttlMinutes: 60
+    maxItems: 10
+
+  - id: nasa-news-rss
+    type: rss
+    label: "NASA Breaking News"
+    category: authority
+    url: "https://www.nasa.gov/news-release/feed/"
+    active: true
+    ttlMinutes: 120
+    maxItems: 5
+
+  # ── SoundCloud (Phase 2 — disabled) ────────────────────────────────────────
+
+  - id: example-soundcloud
+    type: soundcloud-api
+    label: "Example Podcast on SoundCloud"
+    category: brand
+    soundcloudUserId: "soundcloud:users:123456789"
+    active: false
+    ttlMinutes: 120
+    maxItems: 5

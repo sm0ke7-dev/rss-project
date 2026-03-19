@@ -1,0 +1,25 @@
+{
+  "items": [
+    {
+      "id": "test-pdf-active",
+      "title": "Test Active PDF Document",
+      "url": "https://example.gov/test-report.pdf",
+      "author": "Example Government Agency",
+      "pubDate": "2025-01-15T00:00:00Z",
+      "description": "This is a test PDF document that is active and should appear in the feed.",
+      "categories": ["test", "government"],
+      "status": "active",
+      "addedAt": "2026-03-18T10:00:00Z"
+    },
+    {
+      "id": "test-pdf-inactive",
+      "title": "Test Inactive PDF Document",
+      "url": "https://example.gov/old-report.pdf",
+      "author": "Example Government Agency",
+      "pubDate": "2020-01-01T00:00:00Z",
+      "description": "This item is inactive and should be excluded from the feed.",
+      "status": "inactive",
+      "addedAt": "2026-03-18T10:00:00Z"
+    }
+  ]
+}

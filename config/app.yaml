@@ -1,0 +1,27 @@
+# config/app.yaml
+# Application settings for the RSS Super Feed aggregator.
+# Environment variables override these values where noted.
+
+feed:
+  title: "RSS Super Feed"
+  description: "Curated content from trusted YouTube channels, industry RSS feeds, and authoritative documents"
+  link: "https://example.com"
+  imageUrl: "https://example.com/logo.png"
+  language: "en-us"
+
+aggregation:
+  maxFeedItems: 50           # Total items in the composite feed (override: MAX_FEED_ITEMS env var)
+  fetchConcurrency: 5        # Max simultaneous HTTP requests
+  cronSchedule: "0 * * * *"  # Every hour, on the hour (UTC)
+
+websub:
+  ping: false                # Set to true in production with a real public URL
+  hubUrl: "https://pubsubhubbub.appspot.com/"
+
+server:
+  port: 3000                 # Override with PORT env var
+
+paths:
+  outputDir: "./output"
+  cacheDir: "./cache"
+  logsDir: "./logs"
